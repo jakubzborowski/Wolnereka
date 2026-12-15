@@ -1,1 +1,536 @@
-﻿<!DOCTYPE html><html lang="pl"><head><meta charset="UTF-8"><title>Wolnereka</title></head><body><h1>Wolnereka</h1><p>Strona w budowie.</p></body></html>
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Warsztaty AI dla rad pedagogicznych | [Twoja marka]</title>
+<meta name="description" content="Praktyczne warsztaty AI dla rad pedagogicznych. Stacjonarnie w całej Polsce albo online. Nauczyciele przygotowują z AI materiały na swoje lekcje, bez danych uczniów i zgodnie z RODO.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Warsztaty AI dla rad pedagogicznych">
+<meta property="og:description" content="Po warsztacie rada wychodzi z gotową lekcją. Stacjonarnie albo online, bez danych uczniów i zgodnie z RODO.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;display=swap">
+<style>
+body{margin:0;background:#F7F7FB;-webkit-tap-highlight-color:rgba(79,37,184,.18);}
+@media (pointer: fine){html{overscroll-behavior:none}}
+a{color:#4F25B8;}a:hover{color:#24183F;}
+a,button,select,input[type=checkbox]{touch-action:manipulation}
+h1,h2,h3{font-family:'Bricolage Grotesque','Atkinson Hyperlegible Next',system-ui,sans-serif;text-wrap:balance}
+p{text-wrap:pretty}
+section[id]{scroll-margin-top:16px}
+.kratka{background-color:#F7F7FB;background-image:linear-gradient(#E4E1F2 1px,transparent 1px),linear-gradient(90deg,#E4E1F2 1px,transparent 1px);background-size:26px 26px;}
+.num{font-variant-numeric:tabular-nums}
+.skip{position:absolute;left:16px;top:-80px;z-index:20;background:#24183F;color:#FFFFFF;padding:12px 18px;border-radius:6px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px;color:#FFFFFF}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn-primary{background-color:#4F25B8;transition:background-color .15s ease}
+.btn-primary:hover{background-color:#3A1693;color:#FFFFFF}
+.btn-primary:active{background-color:#2A1659}
+.btn-board{background-color:#1F5C46;transition:background-color .15s ease}
+.btn-board:hover{background-color:#174536;color:#FFFFFF}
+.btn-board:active{background-color:#0F3326}
+.btn-ghost{transition:background-color .15s ease,border-color .15s ease}
+.btn-ghost:hover{background-color:#EEEAFB;border-color:#4F25B8;color:#24183F}
+.faq-btn:hover span:first-child{color:#4F25B8}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #2E9E6B;outline-offset:2px}
+input:focus,select:focus,textarea:focus{border-color:#4F25B8}
+@keyframes bell{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+.row1{animation:bell .45s .15s ease-out both}.row2{animation:bell .45s .35s ease-out both}.row3{animation:bell .45s .55s ease-out both}.row4{animation:bell .45s .75s ease-out both}.row5{animation:bell .45s .95s ease-out both}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spin{animation:spin .8s linear infinite;transform-origin:center}
+@media (prefers-reduced-motion: reduce){.row1,.row2,.row3,.row4,.row5{animation:none}.spin{animation-duration:2.4s}.btn-primary,.btn-board,.btn-ghost{transition:none}}
+
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{overflow-x:clip}
+[hidden]{display:none !important}
+.faq-icon{display:flex;flex-shrink:0;transition:transform .2s ease}
+.faq-btn[aria-expanded="true"] .faq-icon{transform:rotate(45deg)}
+.menu-btn{display:none;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #CFC8E8;border-radius:10px;background:#FFFFFF;color:#24183F;cursor:pointer}
+.scroll-hint{display:none;margin:0;font-size:15px;color:#4E4470}
+.field-invalid{border:2px solid #9B1C3A !important}
+@media (max-width: 860px){
+  .head-in{position:relative}
+  .menu-btn{display:inline-flex;order:2}
+  .head-cta{order:3;width:100%;justify-content:space-between}
+  .main-nav{order:4;display:none !important;width:100%;flex-direction:column;gap:0 !important;border-top:1px solid #E4E1F2;padding-top:4px}
+  .main-nav.open{display:flex !important}
+  .main-nav a{border-bottom:1px solid #F0EEF8}
+}
+@media (max-width: 640px){
+  .pad-wrap,.pad-self{padding-top:56px !important;padding-bottom:56px !important;padding-left:16px !important;padding-right:16px !important}
+  #top > div{padding-top:40px !important;padding-bottom:56px !important;gap:40px !important}
+  .form-pad{padding:20px !important}
+  .scroll-hint{display:block}
+  .head-tel{font-size:15px}
+  .t-head{display:none !important}
+  .m-lbl{position:static !important;width:auto !important;height:auto !important;overflow:visible !important;clip:auto !important;white-space:normal !important;font-weight:400;color:#4E4470}
+}
+@media (prefers-reduced-motion: reduce){.faq-icon{transition:none}}
+</style>
+</head>
+<body>
+<div style="font-family: 'Atkinson Hyperlegible Next', system-ui, sans-serif; color: #24183F; background: #F7F7FB; min-height: 100vh; font-size: 17px; position: relative">
+<a class="skip" href="#tresc">Przejdź do treści</a>
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #E4E1F2">
+<div class="head-in" style="max-width: 1180px; margin: 0 auto; padding: 12px max(24px, env(safe-area-inset-right)) 12px max(24px, env(safe-area-inset-left)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
+<a href="#top" translate="no" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #24183F; min-height: 44px">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#4F25B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6z"></path><path d="M10 19a2 2 0 0 0 4 0"></path></svg>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: -0.01em">[Twoja marka]</span>
+</a>
+<button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-glowne" aria-label="Otwórz menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<nav id="menu-glowne" class="main-nav" aria-label="Menu główne" style="display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px">
+<a href="#tematy" style="color: #3B2F5C; text-decoration: none; padding: 12px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Tematy</a>
+<a href="#przebieg" style="color: #3B2F5C; text-decoration: none; padding: 12px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Przebieg</a>
+<a href="#cennik" style="color: #3B2F5C; text-decoration: none; padding: 12px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Cennik</a>
+<a href="#prowadzacy" style="color: #3B2F5C; text-decoration: none; padding: 12px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Prowadzący</a>
+<a href="#pytania" style="color: #3B2F5C; text-decoration: none; padding: 12px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Pytania</a>
+</nav>
+<div class="head-cta" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+<a href="tel:+48000000000" class="num head-tel" style="color: #24183F; font-weight: 700; text-decoration: none; padding: 12px 0; white-space: nowrap">[+48&nbsp;000&nbsp;000&nbsp;000]</a>
+<a class="btn-primary" href="#zamowienie" style="color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 12px 18px; border-radius: 10px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Zamów warsztat</a>
+</div>
+</div>
+</header>
+
+<main id="tresc">
+<section id="top" class="kratka" style="border-bottom: 1px solid #E4E1F2">
+<div class="pad-wrap" style="max-width: 1180px; margin: 0 auto; padding: 80px 24px 88px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+<div style="flex: 1 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 26px; padding-top: 12px">
+<h1 style="margin: 0; font-size: clamp(42px, 5.6vw, 76px); line-height: 0.98; letter-spacing: -0.035em; font-weight: 800; color: #24183F; max-width: 14ch">Warsztaty AI, po których rada wychodzi z&nbsp;gotową lekcją</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #3B2F5C; max-width: 34em">Przyjeżdżamy do Twojej szkoły albo łączymy się online. W&nbsp;3&nbsp;godziny lekcyjne nauczyciele przygotowują z&nbsp;AI materiały na najbliższe zajęcia, bez danych uczniów i&nbsp;zgodnie z&nbsp;RODO.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn-primary" href="#zamowienie" style="color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 18px; padding: 16px 26px; border-radius: 10px">Zamów warsztat dla rady</a>
+<a class="btn-ghost" href="#tematy" style="background: #FFFFFF; color: #24183F; text-decoration: none; font-weight: 700; font-size: 18px; padding: 15px 25px; border-radius: 10px; border: 1px solid #CFC8E8">Przejrzyj tematy</a>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4E4470; max-width: 34em">Działamy w&nbsp;całej Polsce. Fakturę wystawiamy po szkoleniu, a&nbsp;każdy uczestnik dostaje imienne zaświadczenie.</p>
+</div>
+
+<div style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; border: 1px solid rgba(79,37,184,.22); border-radius: 6px; box-shadow: 8px 8px 0 #D8EFE3, 0 1px 2px rgba(42,22,89,.08), 0 12px 28px rgba(42,22,89,.08)">
+<div style="padding: 18px 22px; border-bottom: 2px solid #24183F; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
+<h2 style="margin: 0; font-size: 22px; letter-spacing: -0.01em">Plan warsztatu</h2>
+<span style="font-size: 15px; color: #4E4470">AI w&nbsp;pracy nauczyciela, wtorek po lekcjach</span>
+</div>
+<div class="row1" style="display: grid; grid-template-columns: 112px minmax(0, 1fr); border-bottom: 1px solid #E4E1F2">
+<div class="num" style="padding: 16px 18px; font-weight: 700; color: #4F25B8; border-right: 1px solid #E4E1F2"><time>14:00</time><br><span style="font-weight: 400; color: #4E4470"><time>14:45</time></span></div>
+<div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700">Jak działa AI i&nbsp;gdzie się myli</span><span style="font-size: 15px; color: #4E4470">Czego nigdy nie wklejać do czatu</span></div>
+</div>
+<div class="row2" style="display: grid; grid-template-columns: 112px minmax(0, 1fr); border-bottom: 1px solid #E4E1F2; background: #F7F7FB">
+<div class="num" style="padding: 10px 18px; color: #4E4470; border-right: 1px solid #E4E1F2; font-size: 15px"><time>14:45</time></div>
+<div style="padding: 10px 18px; font-size: 15px; color: #4E4470; display: flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6z"></path><path d="M10 19a2 2 0 0 0 4 0"></path></svg>Przerwa, 10&nbsp;minut</div>
+</div>
+<div class="row3" style="display: grid; grid-template-columns: 112px minmax(0, 1fr); border-bottom: 1px solid #E4E1F2">
+<div class="num" style="padding: 16px 18px; font-weight: 700; color: #4F25B8; border-right: 1px solid #E4E1F2"><time>14:55</time><br><span style="font-weight: 400; color: #4E4470"><time>15:40</time></span></div>
+<div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700">Karta pracy na 3&nbsp;poziomach</span><span style="font-size: 15px; color: #4E4470">Każdy na swoim przedmiocie i&nbsp;swojej klasie</span></div>
+</div>
+<div class="row4" style="display: grid; grid-template-columns: 112px minmax(0, 1fr); border-bottom: 1px solid #E4E1F2; background: #F7F7FB">
+<div class="num" style="padding: 10px 18px; color: #4E4470; border-right: 1px solid #E4E1F2; font-size: 15px"><time>15:40</time></div>
+<div style="padding: 10px 18px; font-size: 15px; color: #4E4470; display: flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6z"></path><path d="M10 19a2 2 0 0 0 4 0"></path></svg>Przerwa, 10&nbsp;minut</div>
+</div>
+<div class="row5" style="display: grid; grid-template-columns: 112px minmax(0, 1fr)">
+<div class="num" style="padding: 16px 18px; font-weight: 700; color: #4F25B8; border-right: 1px solid #E4E1F2"><time>15:50</time><br><span style="font-weight: 400; color: #4E4470"><time>16:35</time></span></div>
+<div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700">Sprawdzian z&nbsp;kluczem w&nbsp;kwadrans</span><span style="font-size: 15px; color: #4E4470">Plus szkolne zasady korzystania z&nbsp;AI</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="h-korzysci" style="background: #FFFFFF; border-bottom: 1px solid #E4E1F2">
+<div class="pad-wrap" style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 40px 64px">
+<h2 id="h-korzysci" style="flex: 1 1 280px; margin: 0; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -0.025em">Co zyskuje Twoja szkoła</h2>
+<div style="flex: 3 1 600px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 3px solid #4F25B8; padding-top: 18px">
+<h3 style="margin: 0; font-size: 22px; letter-spacing: -0.01em">Dyrekcja</h3>
+<p style="margin: 0; line-height: 1.6; color: #3B2F5C">Wspólne zasady korzystania z&nbsp;AI, spokój w&nbsp;sprawie RODO i&nbsp;AI Act oraz gotowe odpowiedzi dla rodziców.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 3px solid #1F5C46; padding-top: 18px">
+<h3 style="margin: 0; font-size: 22px; letter-spacing: -0.01em">Nauczyciele</h3>
+<p style="margin: 0; line-height: 1.6; color: #3B2F5C">Mniej wieczorów nad kartami pracy, łatwiejsze różnicowanie zadań i&nbsp;pomysł na prace domowe pisane przez AI.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 3px solid #4F25B8; padding-top: 18px">
+<h3 style="margin: 0; font-size: 22px; letter-spacing: -0.01em">Uczniowie</h3>
+<p style="margin: 0; line-height: 1.6; color: #3B2F5C">Materiały na swoim poziomie i&nbsp;nauczyciel, który umie rozmawiać o&nbsp;AI krytycznie.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="pad-self" id="tematy" aria-labelledby="h-tematy" style="max-width: 1180px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 640px">
+<h2 id="h-tematy" style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.04; letter-spacing: -0.03em">Tematy warsztatów</h2>
+<p style="margin: 0; line-height: 1.6; color: #3B2F5C">Każdy temat prowadzimy stacjonarnie albo online. Przed warsztatem pytamy, jakich przedmiotów uczycie, i&nbsp;dobieramy do nich przykłady.</p>
+</div>
+<a href="#zamowienie" style="font-weight: 700; padding: 12px 0">Zaproponuj własny temat</a>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid rgba(79,37,184,.22); border-radius: 6px">
+<div class="t-head" aria-hidden="true" style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 14px 24px; border-bottom: 2px solid #24183F; font-size: 15px; font-weight: 700; color: #4E4470">
+<span style="flex: 3 1 320px">Temat</span><span style="flex: 1 1 150px">Dla kogo</span><span style="flex: 1 1 110px">Czas</span><span style="flex: 1 1 110px">Cena od</span>
+</div>
+
+<ul style="margin: 0; padding: 0; list-style: none">
+<li style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 24px; border-bottom: 1px solid #E4E1F2; background: #EAF6EF">
+<div style="flex: 3 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="align-self: flex-start; font-size: 14px; font-weight: 700; color: #FFFFFF; background: #1F5C46; padding: 4px 10px; border-radius: 4px">Najczęściej zamawiany</span>
+<h3 style="margin: 0; font-size: 23px; letter-spacing: -0.015em">AI w&nbsp;pracy nauczyciela: start</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3B2F5C">Dobre polecenia w&nbsp;ChatGPT, Gemini i&nbsp;Copilocie, potem scenariusze, karty pracy i&nbsp;kartkówki.</p>
+</div>
+<span style="flex: 1 1 150px"><span class="sr m-lbl">Dla kogo: </span>Cała rada</span><span class="num" style="flex: 1 1 110px"><span class="sr m-lbl">Czas: </span>3&nbsp;h lekcyjne</span><span class="num" style="flex: 1 1 110px; font-weight: 700"><span class="sr m-lbl">Cena od </span>[CENA]&nbsp;zł</span>
+</li>
+
+<li style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 24px; border-bottom: 1px solid #E4E1F2">
+<div style="flex: 3 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-size: 23px; letter-spacing: -0.015em">Polityka AI w&nbsp;szkole</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3B2F5C">Szkolne zasady korzystania z&nbsp;AI, RODO, AI Act, prawa autorskie i&nbsp;rozmowa z&nbsp;rodzicami.</p>
+</div>
+<span style="flex: 1 1 150px"><span class="sr m-lbl">Dla kogo: </span>Dyrekcja i&nbsp;kadra</span><span class="num" style="flex: 1 1 110px"><span class="sr m-lbl">Czas: </span>2–3&nbsp;h</span><span class="num" style="flex: 1 1 110px; font-weight: 700"><span class="sr m-lbl">Cena od </span>[CENA]&nbsp;zł</span>
+</li>
+
+<li style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 24px; border-bottom: 1px solid #E4E1F2">
+<div style="flex: 3 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-size: 23px; letter-spacing: -0.015em">Ocenianie i&nbsp;informacja zwrotna</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3B2F5C">Rubryki, klucze odpowiedzi, ocenianie kształtujące i&nbsp;zadania, których AI nie odrobi za ucznia.</p>
+</div>
+<span style="flex: 1 1 150px"><span class="sr m-lbl">Dla kogo: </span>Wszystkie przedmioty</span><span class="num" style="flex: 1 1 110px"><span class="sr m-lbl">Czas: </span>3&nbsp;h lekcyjne</span><span class="num" style="flex: 1 1 110px; font-weight: 700"><span class="sr m-lbl">Cena od </span>[CENA]&nbsp;zł</span>
+</li>
+
+<li style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 24px; border-bottom: 1px solid #E4E1F2">
+<div style="flex: 3 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-size: 23px; letter-spacing: -0.015em">AI na lekcjach języków obcych</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3B2F5C">Dialogi i&nbsp;teksty na poziomach A1–C1 oraz rozmowa z&nbsp;AI jako trening mówienia.</p>
+</div>
+<span style="flex: 1 1 150px"><span class="sr m-lbl">Dla kogo: </span>Języki obce</span><span class="num" style="flex: 1 1 110px"><span class="sr m-lbl">Czas: </span>3&nbsp;h lekcyjne</span><span class="num" style="flex: 1 1 110px; font-weight: 700"><span class="sr m-lbl">Cena od </span>[CENA]&nbsp;zł</span>
+</li>
+
+<li style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 24px; border-bottom: 1px solid #E4E1F2">
+<div style="flex: 3 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-size: 23px; letter-spacing: -0.015em">AI w&nbsp;edukacji wczesnoszkolnej</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3B2F5C">Karty pracy, historyjki i&nbsp;pomoce wizualne. Dziecko pracuje bez ekranu, AI wspiera nauczyciela.</p>
+</div>
+<span style="flex: 1 1 150px"><span class="sr m-lbl">Dla kogo: </span>Przedszkole, klasy 1–3</span><span class="num" style="flex: 1 1 110px"><span class="sr m-lbl">Czas: </span>3&nbsp;h lekcyjne</span><span class="num" style="flex: 1 1 110px; font-weight: 700"><span class="sr m-lbl">Cena od </span>[CENA]&nbsp;zł</span>
+</li>
+
+<li style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 24px">
+<div style="flex: 3 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-size: 23px; letter-spacing: -0.015em">Etyka, dezinformacja i&nbsp;cyfrowa higiena</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3B2F5C">Jak rozpoznać deepfake i&nbsp;jak rozmawiać z&nbsp;uczniami o&nbsp;odpowiedzialnym korzystaniu z&nbsp;AI.</p>
+</div>
+<span style="flex: 1 1 150px"><span class="sr m-lbl">Dla kogo: </span>Cała rada</span><span class="num" style="flex: 1 1 110px"><span class="sr m-lbl">Czas: </span>2–3&nbsp;h</span><span class="num" style="flex: 1 1 110px; font-weight: 700"><span class="sr m-lbl">Cena od </span>[CENA]&nbsp;zł</span>
+</li>
+</ul>
+</div>
+</section>
+
+<section id="przebieg" aria-labelledby="h-przebieg" style="background: #1F5C46; color: #F2FAF5">
+<div class="pad-wrap" style="max-width: 1180px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end">
+<h2 id="h-przebieg" style="flex: 1 1 420px; margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.04; letter-spacing: -0.03em; color: #FFFFFF">Mniej slajdów, więcej pracy przy laptopie</h2>
+<p style="flex: 1 1 360px; margin: 0; line-height: 1.6; color: #D3EEDF">Teoria zajmuje około 20% czasu. Przez resztę nauczyciele pracują nad własnymi materiałami, a&nbsp;trener chodzi między stolikami.</p>
+</div>
+<div role="img" aria-label="Podział czasu warsztatu: około 20% teorii i 80% ćwiczeń" style="display: flex; height: 64px; border: 2px solid #F2FAF5; border-radius: 6px; overflow: hidden">
+<div style="flex: 0 0 20%; display: flex; align-items: center; padding: 0 16px; font-weight: 700; color: #F2FAF5; border-right: 2px solid #F2FAF5">Teoria</div>
+<div style="flex: 1 1 auto; display: flex; align-items: center; padding: 0 16px; font-weight: 700; background: #F2FAF5; color: #1F5C46">Ćwiczenia na Waszych przedmiotach</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 21px; color: #FFFFFF">Materiał na jutro</h3><p style="margin: 0; line-height: 1.6; color: #D3EEDF">Każdy wychodzi z&nbsp;kartą pracy albo sprawdzianem na najbliższą lekcję.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 21px; color: #FFFFFF">Zbiór poleceń</h3><p style="margin: 0; line-height: 1.6; color: #D3EEDF">Sprawdzone polecenia do skopiowania, posortowane według zadań nauczyciela.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 21px; color: #FFFFFF">Zaświadczenia</h3><p style="margin: 0; line-height: 1.6; color: #D3EEDF">Imienne, dla każdego uczestnika, do dokumentacji doskonalenia zawodowego.</p></div>
+</div>
+</div>
+</section>
+
+<section class="pad-self" id="cennik" aria-labelledby="h-cennik" style="max-width: 1180px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 640px">
+<h2 id="h-cennik" style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.04; letter-spacing: -0.03em">Cennik</h2>
+<p style="margin: 0; line-height: 1.6; color: #3B2F5C">Ceny dotyczą całej rady pedagogicznej do 35&nbsp;osób. Dla większej grupy przygotujemy wycenę w&nbsp;ciągu [2]&nbsp;dni roboczych.</p>
+</div>
+<p class="scroll-hint" aria-hidden="true">Przesuń tabelę w bok, żeby zobaczyć wszystkie formy</p>
+<div tabindex="0" role="region" aria-label="Tabela cen, przewijana w poziomie na małych ekranach" style="overflow-x: auto; background: #FFFFFF; border: 1px solid rgba(79,37,184,.22); border-radius: 6px">
+<table class="num" style="width: 100%; min-width: 680px; border-collapse: collapse; font-size: 16px">
+<caption class="sr">Porównanie form warsztatu</caption>
+<thead>
+<tr style="border-bottom: 2px solid #24183F">
+<td style="padding: 20px 24px; width: 28%"></td>
+<th scope="col" style="text-align: left; padding: 20px 24px; background: #EAF6EF; vertical-align: bottom"><span style="display: block; font-size: 14px; font-weight: 700; color: #1F5C46; margin-bottom: 4px">Polecana</span><span style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Stacjonarnie w&nbsp;szkole</span></th>
+<th scope="col" style="text-align: left; padding: 20px 24px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px; vertical-align: bottom">Online na żywo</th>
+<th scope="col" style="text-align: left; padding: 20px 24px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px; vertical-align: bottom">Nagranie</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom: 1px solid #E4E1F2"><th scope="row" style="text-align: left; padding: 18px 24px; font-weight: 500; color: #4E4470">Cena brutto</th><td style="padding: 18px 24px; background: #EAF6EF; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 30px">[CENA]&nbsp;zł</td><td style="padding: 18px 24px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 30px">[CENA]&nbsp;zł</td><td style="padding: 18px 24px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 30px">[CENA]&nbsp;zł</td></tr>
+<tr style="border-bottom: 1px solid #E4E1F2"><th scope="row" style="text-align: left; padding: 18px 24px; font-weight: 500; color: #4E4470">Czas</th><td style="padding: 18px 24px; background: #EAF6EF">3&nbsp;godziny lekcyjne</td><td style="padding: 18px 24px">2&nbsp;godziny zegarowe</td><td style="padding: 18px 24px">Dostęp przez [30]&nbsp;dni</td></tr>
+<tr style="border-bottom: 1px solid #E4E1F2"><th scope="row" style="text-align: left; padding: 18px 24px; font-weight: 500; color: #4E4470">Pytania do trenera</th><td style="padding: 18px 24px; background: #EAF6EF">Na miejscu, przy stoliku</td><td style="padding: 18px 24px">Głosem i&nbsp;na czacie</td><td style="padding: 18px 24px">[Do ustalenia]</td></tr>
+<tr style="border-bottom: 1px solid #E4E1F2"><th scope="row" style="text-align: left; padding: 18px 24px; font-weight: 500; color: #4E4470">Dojazd trenera</th><td style="padding: 18px 24px; background: #EAF6EF">W&nbsp;cenie</td><td style="padding: 18px 24px">Nie dotyczy</td><td style="padding: 18px 24px">Nie dotyczy</td></tr>
+<tr style="border-bottom: 1px solid #E4E1F2"><th scope="row" style="text-align: left; padding: 18px 24px; font-weight: 500; color: #4E4470">Materiały i&nbsp;zaświadczenia</th><td style="padding: 18px 24px; background: #EAF6EF">Tak</td><td style="padding: 18px 24px">Tak, w&nbsp;wersji elektronicznej</td><td style="padding: 18px 24px">Tak, po obejrzeniu</td></tr>
+<tr><td style="padding: 18px 24px"></td><td style="padding: 18px 24px; background: #EAF6EF"><a class="btn-board" href="#zamowienie" aria-label="Zapytaj o termin warsztatu stacjonarnego" style="display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 10px 18px; border-radius: 4px">Zapytaj o&nbsp;termin</a></td><td style="padding: 18px 24px"><a class="btn-ghost" href="#zamowienie" aria-label="Zapytaj o termin warsztatu online" style="display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; color: #24183F; text-decoration: none; font-weight: 700; padding: 9px 17px; border-radius: 4px; border: 1px solid #CFC8E8">Zapytaj o&nbsp;termin</a></td><td style="padding: 18px 24px"><a class="btn-ghost" href="#zamowienie" aria-label="Zapytaj o dostęp do nagrania" style="display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; color: #24183F; text-decoration: none; font-weight: 700; padding: 9px 17px; border-radius: 4px; border: 1px solid #CFC8E8">Zapytaj o&nbsp;dostęp</a></td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 0; font-size: 16px; color: #4E4470">Nie pobieramy zaliczek. Fakturę z&nbsp;14-dniowym terminem wystawiamy po szkoleniu, na szkołę lub organ prowadzący.</p>
+</section>
+
+<section aria-labelledby="h-kroki" style="background: #FFFFFF; border-top: 1px solid #E4E1F2; border-bottom: 1px solid #E4E1F2">
+<div class="pad-wrap" style="max-width: 1180px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
+<h2 id="h-kroki" style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.04; letter-spacing: -0.03em">Jak zamówić warsztat</h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px">
+<li style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #24183F; padding-top: 16px"><span aria-hidden="true" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #4F25B8">1</span><h3 style="margin: 0; font-size: 21px">Wysyłasz zapytanie</h3><p style="margin: 0; line-height: 1.6; color: #3B2F5C">Formularzem poniżej albo telefonicznie.</p></li>
+<li style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #24183F; padding-top: 16px"><span aria-hidden="true" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #4F25B8">2</span><h3 style="margin: 0; font-size: 21px">Dostajesz ofertę</h3><p style="margin: 0; line-height: 1.6; color: #3B2F5C">W&nbsp;ciągu [2]&nbsp;dni roboczych, z&nbsp;programem i&nbsp;propozycją terminów.</p></li>
+<li style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #24183F; padding-top: 16px"><span aria-hidden="true" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #4F25B8">3</span><h3 style="margin: 0; font-size: 21px">Prowadzimy warsztat</h3><p style="margin: 0; line-height: 1.6; color: #3B2F5C">Wcześniej trener pyta o&nbsp;Wasze przedmioty i&nbsp;poziom.</p></li>
+<li style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #24183F; padding-top: 16px"><span aria-hidden="true" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #1F5C46">4</span><h3 style="margin: 0; font-size: 21px">Wysyłamy materiały</h3><p style="margin: 0; line-height: 1.6; color: #3B2F5C">Zaświadczenia, zbiór poleceń i&nbsp;fakturę.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="pad-self" id="prowadzacy" aria-labelledby="h-prowadzacy" style="max-width: 1180px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 40px 64px">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 14px">
+<h2 id="h-prowadzacy" style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.04; letter-spacing: -0.03em">Prowadzący</h2>
+<p style="margin: 0; line-height: 1.6; color: #3B2F5C">Uczą nauczyciele, którzy sami używają AI w&nbsp;klasie.</p>
+</div>
+<ul style="flex: 2 1 560px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column">
+<li style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 22px 0; border-top: 1px solid #CFC8E8">
+<div role="img" aria-label="Miejsce na zdjęcie prowadzącej" style="width: 72px; height: 72px; flex-shrink: 0; border-radius: 50%; background: #E9E3FA; color: #4F25B8; display: flex; align-items: center; justify-content: center; font-weight: 700">[foto]</div>
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 21px">[Imię Nazwisko]</h3><span style="color: #1F5C46; font-weight: 700">[Nauczycielka j.&nbsp;polskiego, trenerka AI]</span><p style="margin: 0; line-height: 1.6; color: #3B2F5C">[2&nbsp;zdania o&nbsp;doświadczeniu: lata w&nbsp;szkole, liczba szkoleń, specjalizacja.]</p></div>
+</li>
+<li style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 22px 0; border-top: 1px solid #CFC8E8">
+<div role="img" aria-label="Miejsce na zdjęcie prowadzącego" style="width: 72px; height: 72px; flex-shrink: 0; border-radius: 50%; background: #DDF1E6; color: #1F5C46; display: flex; align-items: center; justify-content: center; font-weight: 700">[foto]</div>
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 21px">[Imię Nazwisko]</h3><span style="color: #1F5C46; font-weight: 700">[Nauczyciel informatyki]</span><p style="margin: 0; line-height: 1.6; color: #3B2F5C">[2&nbsp;zdania o&nbsp;doświadczeniu: lata w&nbsp;szkole, liczba szkoleń, specjalizacja.]</p></div>
+</li>
+<li style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 22px 0; border-top: 1px solid #CFC8E8; border-bottom: 1px solid #CFC8E8">
+<div role="img" aria-label="Miejsce na zdjęcie prowadzącej" style="width: 72px; height: 72px; flex-shrink: 0; border-radius: 50%; background: #E9E3FA; color: #4F25B8; display: flex; align-items: center; justify-content: center; font-weight: 700">[foto]</div>
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 21px">[Imię Nazwisko]</h3><span style="color: #1F5C46; font-weight: 700">[Była dyrektorka szkoły, RODO w&nbsp;oświacie]</span><p style="margin: 0; line-height: 1.6; color: #3B2F5C">[2&nbsp;zdania o&nbsp;doświadczeniu: lata w&nbsp;szkole, liczba szkoleń, specjalizacja.]</p></div>
+</li>
+</ul>
+</section>
+
+<section aria-labelledby="h-opinie" class="kratka" style="border-top: 1px solid #E4E1F2; border-bottom: 1px solid #E4E1F2">
+<div class="pad-wrap" style="max-width: 1180px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 32px">
+<h2 id="h-opinie" class="sr">Opinie szkół</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start">
+<figure style="flex: 2 1 520px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 22px">
+<blockquote style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.2; letter-spacing: -0.02em; color: #24183F">„[Wstaw najmocniejszą prawdziwą opinię szkoły po warsztacie]”</blockquote>
+<figcaption style="font-size: 16px; color: #4E4470"><strong style="color: #24183F">[Imię Nazwisko]</strong>, [dyrektor, Szkoła Podstawowa nr&nbsp;…]</figcaption>
+</figure>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<figure style="margin: 0; background: #FFFFFF; border: 1px solid rgba(79,37,184,.22); border-radius: 6px; padding: 20px; display: flex; flex-direction: column; gap: 10px"><blockquote style="margin: 0; line-height: 1.6">„[Krótka opinia nauczyciela]”</blockquote><figcaption style="font-size: 15px; color: #4E4470">[Imię], [przedmiot, szkoła]</figcaption></figure>
+<figure style="margin: 0; background: #FFFFFF; border: 1px solid rgba(79,37,184,.22); border-radius: 6px; padding: 20px; display: flex; flex-direction: column; gap: 10px"><blockquote style="margin: 0; line-height: 1.6">„[Krótka opinia nauczyciela]”</blockquote><figcaption style="font-size: 15px; color: #4E4470">[Imię], [przedmiot, szkoła]</figcaption></figure>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4E4470">[Akredytacja kuratora oświaty, jeśli ją macie.] Referencje szkół wyślemy na prośbę.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="pad-self" id="pytania" aria-labelledby="h-pytania" style="max-width: 820px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 28px">
+<h2 id="h-pytania" style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.04; letter-spacing: -0.03em">Pytania przed zamówieniem</h2>
+<div style="border-top: 2px solid #24183F">
+<div id="pytanie-1" class="faq-item" style="border-bottom: 1px solid #CFC8E8; scroll-margin-top: 16px">
+<h3 style="margin: 0; font-size: 20px">
+<button class="faq-btn" type="button" aria-expanded="true" aria-controls="odp-1" style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; background: transparent; border: 0; cursor: pointer; text-align: left; font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; font-weight: 700; color: #24183F; min-height: 44px">
+<span style="transition: color .15s ease">Czy nauczyciele muszą znać AI przed warsztatem?</span>
+<span class="faq-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4F25B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+</button>
+</h3>
+<p id="odp-1" style="margin: 0; padding: 0 0 22px; line-height: 1.65; color: #3B2F5C; max-width: 62ch">Nie. Zaczynamy od podstaw, a&nbsp;w&nbsp;grupach o&nbsp;różnym poziomie różnicujemy zadania. Wystarczy laptop lub tablet z&nbsp;internetem.</p>
+</div>
+<div id="pytanie-2" class="faq-item" style="border-bottom: 1px solid #CFC8E8; scroll-margin-top: 16px">
+<h3 style="margin: 0; font-size: 20px">
+<button class="faq-btn" type="button" aria-expanded="false" aria-controls="odp-2" style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; background: transparent; border: 0; cursor: pointer; text-align: left; font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; font-weight: 700; color: #24183F; min-height: 44px">
+<span style="transition: color .15s ease">Ile trwa jeden warsztat?</span>
+<span class="faq-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4F25B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+</button>
+</h3>
+<p id="odp-2" hidden style="margin: 0; padding: 0 0 22px; line-height: 1.65; color: #3B2F5C; max-width: 62ch">Standardowo 3&nbsp;godziny lekcyjne stacjonarnie albo 2&nbsp;godziny zegarowe online. Dłuższe formy ustalimy z&nbsp;Tobą indywidualnie.</p>
+</div>
+<div id="pytanie-3" class="faq-item" style="border-bottom: 1px solid #CFC8E8; scroll-margin-top: 16px">
+<h3 style="margin: 0; font-size: 20px">
+<button class="faq-btn" type="button" aria-expanded="false" aria-controls="odp-3" style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; background: transparent; border: 0; cursor: pointer; text-align: left; font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; font-weight: 700; color: #24183F; min-height: 44px">
+<span style="transition: color .15s ease">Co z&nbsp;RODO i&nbsp;danymi uczniów?</span>
+<span class="faq-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4F25B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+</button>
+</h3>
+<p id="odp-3" hidden style="margin: 0; padding: 0 0 22px; line-height: 1.65; color: #3B2F5C; max-width: 62ch">Uczymy pracy bez danych osobowych uczniów i&nbsp;bez informacji objętych tajemnicą rady. Pokazujemy też, które ustawienia narzędzi włączyć w&nbsp;szkole.</p>
+</div>
+<div id="pytanie-4" class="faq-item" style="border-bottom: 1px solid #CFC8E8; scroll-margin-top: 16px">
+<h3 style="margin: 0; font-size: 20px">
+<button class="faq-btn" type="button" aria-expanded="false" aria-controls="odp-4" style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; background: transparent; border: 0; cursor: pointer; text-align: left; font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; font-weight: 700; color: #24183F; min-height: 44px">
+<span style="transition: color .15s ease">Czy uczestnicy dostają zaświadczenie?</span>
+<span class="faq-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4F25B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+</button>
+</h3>
+<p id="odp-4" hidden style="margin: 0; padding: 0 0 22px; line-height: 1.65; color: #3B2F5C; max-width: 62ch">Tak. Każdy uczestnik dostaje imienne zaświadczenie i&nbsp;materiały po warsztacie.</p>
+</div>
+<div id="pytanie-5" class="faq-item" style="border-bottom: 1px solid #CFC8E8; scroll-margin-top: 16px">
+<h3 style="margin: 0; font-size: 20px">
+<button class="faq-btn" type="button" aria-expanded="false" aria-controls="odp-5" style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; background: transparent; border: 0; cursor: pointer; text-align: left; font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; font-weight: 700; color: #24183F; min-height: 44px">
+<span style="transition: color .15s ease">Czy warsztat może dotyczyć naszych przedmiotów?</span>
+<span class="faq-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4F25B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+</button>
+</h3>
+<p id="odp-5" hidden style="margin: 0; padding: 0 0 22px; line-height: 1.65; color: #3B2F5C; max-width: 62ch">Tak. Przed warsztatem trener pyta, czego uczycie, i&nbsp;przygotowuje przykłady pod Waszą radę.</p>
+</div>
+<div id="pytanie-6" class="faq-item" style="border-bottom: 1px solid #CFC8E8; scroll-margin-top: 16px">
+<h3 style="margin: 0; font-size: 20px">
+<button class="faq-btn" type="button" aria-expanded="false" aria-controls="odp-6" style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; background: transparent; border: 0; cursor: pointer; text-align: left; font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; font-weight: 700; color: #24183F; min-height: 44px">
+<span style="transition: color .15s ease">Jak i&nbsp;kiedy płacimy?</span>
+<span class="faq-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4F25B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+</button>
+</h3>
+<p id="odp-6" hidden style="margin: 0; padding: 0 0 22px; line-height: 1.65; color: #3B2F5C; max-width: 62ch">Po szkoleniu, na fakturę z&nbsp;14-dniowym terminem, wystawioną na szkołę lub organ prowadzący. Nie pobieramy zaliczek.</p>
+</div>
+</div>
+</section>
+
+<section id="zamowienie" aria-labelledby="h-zamowienie" style="background: #2A1659">
+<div class="pad-wrap" style="max-width: 1180px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 id="h-zamowienie" style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.04; letter-spacing: -0.03em; color: #FFFFFF">Zamów warsztat dla swojej rady</h2>
+<p style="margin: 0; line-height: 1.6; color: #DCD3F5">Odpowiemy w&nbsp;ciągu [2]&nbsp;dni roboczych. Wyślemy ofertę, program i&nbsp;wolne terminy.</p>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<a href="tel:+48000000000" class="num" style="color: #FFFFFF; font-weight: 700; font-size: 20px; text-decoration: none; padding: 8px 0; min-height: 44px; box-sizing: border-box">[+48&nbsp;000&nbsp;000&nbsp;000]</a>
+<a href="mailto:kontakt@twojadomena.pl" translate="no" style="color: #C7F0D8; text-decoration: none; padding: 8px 0; min-height: 44px; box-sizing: border-box">[kontakt@twojadomena.pl]</a>
+</div>
+</div>
+
+<div style="flex: 1 1 560px; min-width: 0; background: #FFFFFF; border: 1px solid rgba(255,255,255,.35); border-radius: 6px; box-shadow: 0 1px 2px rgba(15,8,40,.3), 0 20px 40px rgba(15,8,40,.35)">
+<div id="form-ok" hidden tabindex="-1" role="status" style="padding: 40px 32px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1F5C46" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8 12.5l2.5 2.5L16 9.5"></path></svg>
+<h3 style="margin: 0; font-size: 26px">Zapytanie wysłane</h3>
+<p style="margin: 0; line-height: 1.6; color: #3B2F5C">Dziękujemy. Ofertę i&nbsp;wolne terminy wyślemy na podany e-mail w&nbsp;ciągu [2]&nbsp;dni roboczych.</p>
+<button class="btn-ghost" type="button" id="form-reset" style="background: #FFFFFF; color: #24183F; font-family: inherit; font-weight: 700; font-size: 16px; padding: 11px 17px; border-radius: 4px; border: 1px solid #CFC8E8; cursor: pointer; min-height: 44px">Wyślij kolejne zapytanie</button>
+</div>
+<form id="zapytanie" class="form-pad" novalidate data-endpoint="" data-mailto="kontakt@twojadomena.pl" aria-describedby="form-hint" style="padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px">
+<p id="form-hint" style="grid-column: 1 / -1; margin: 0; font-size: 15px; color: #4E4470">Pola oznaczone * są wymagane.</p>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="f-name" style="font-size: 15px; font-weight: 700">Imię i&nbsp;nazwisko *</label>
+<input id="f-name" type="text" name="name" autocomplete="name" aria-invalid="false" aria-describedby="e-name" required style="font-family: inherit; font-size: 17px; padding: 12px; border: 1px solid #A99FCC; border-radius: 4px; min-height: 46px; box-sizing: border-box; color: #24183F; background-color: #FFFFFF">
+<span id="e-name" hidden class="field-err" style="font-size: 14px; color: #9B1C3A; font-weight: 700">Wpisz imię i&nbsp;nazwisko, żebyśmy wiedzieli, do kogo pisać.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="f-school" style="font-size: 15px; font-weight: 700">Szkoła lub przedszkole</label>
+<input id="f-school" type="text" name="school" autocomplete="organization" placeholder="np. Szkoła Podstawowa nr 12 w Lublinie…" style="font-family: inherit; font-size: 17px; padding: 12px; border: 1px solid #A99FCC; border-radius: 4px; min-height: 46px; box-sizing: border-box; color: #24183F; background-color: #FFFFFF">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="f-email" style="font-size: 15px; font-weight: 700">E-mail *</label>
+<input id="f-email" type="email" name="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="dyrektor@szkola.edu.pl…" aria-invalid="false" aria-describedby="e-email" required style="font-family: inherit; font-size: 17px; padding: 12px; border: 1px solid #A99FCC; border-radius: 4px; min-height: 46px; box-sizing: border-box; color: #24183F; background-color: #FFFFFF">
+<span id="e-email" hidden class="field-err" style="font-size: 14px; color: #9B1C3A; font-weight: 700">Wpisz pełny adres e-mail, na przykład imie@szkola.pl.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="f-phone" style="font-size: 15px; font-weight: 700">Telefon</label>
+<input id="f-phone" type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="600 000 000…" style="font-family: inherit; font-size: 17px; padding: 12px; border: 1px solid #A99FCC; border-radius: 4px; min-height: 46px; box-sizing: border-box; color: #24183F; background-color: #FFFFFF">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="f-topic" style="font-size: 15px; font-weight: 700">Temat</label>
+<select id="f-topic" name="topic" style="font-family: inherit; font-size: 17px; padding: 12px; border: 1px solid #A99FCC; border-radius: 4px; min-height: 46px; color: #24183F; background-color: #FFFFFF"><option>AI w pracy nauczyciela: start</option><option>Polityka AI w szkole</option><option>Ocenianie i informacja zwrotna</option><option>AI na lekcjach języków obcych</option><option>AI w edukacji wczesnoszkolnej</option><option>Etyka, dezinformacja i cyfrowa higiena</option><option>Własny temat</option></select>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="f-format" style="font-size: 15px; font-weight: 700">Forma</label>
+<select id="f-format" name="format" style="font-family: inherit; font-size: 17px; padding: 12px; border: 1px solid #A99FCC; border-radius: 4px; min-height: 46px; color: #24183F; background-color: #FFFFFF"><option>Stacjonarnie w szkole</option><option>Online na żywo</option><option>Nagranie</option></select>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="f-people" style="font-size: 15px; font-weight: 700">Liczba uczestników</label>
+<input id="f-people" type="text" name="people" inputmode="numeric" autocomplete="off" placeholder="np. 28…" style="font-family: inherit; font-size: 17px; padding: 12px; border: 1px solid #A99FCC; border-radius: 4px; min-height: 46px; box-sizing: border-box; color: #24183F; background-color: #FFFFFF">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="f-date" style="font-size: 15px; font-weight: 700">Preferowany termin</label>
+<input id="f-date" type="text" name="date" autocomplete="off" placeholder="np. druga połowa stycznia…" style="font-family: inherit; font-size: 17px; padding: 12px; border: 1px solid #A99FCC; border-radius: 4px; min-height: 46px; box-sizing: border-box; color: #24183F; background-color: #FFFFFF">
+</div>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px">
+<label for="f-notes" style="font-size: 15px; font-weight: 700">Czego uczycie i&nbsp;co chcecie wynieść z&nbsp;warsztatu</label>
+<textarea id="f-notes" name="notes" rows="3" placeholder="np. głównie przedmioty ścisłe, połowa rady zna już ChatGPT…" style="font-family: inherit; font-size: 17px; padding: 12px; border: 1px solid #A99FCC; border-radius: 4px; resize: vertical; color: #24183F; background-color: #FFFFFF"></textarea>
+</div>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px">
+<label for="f-consent" style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #3B2F5C; padding: 10px 0; cursor: pointer; min-height: 44px; box-sizing: border-box"><input id="f-consent" type="checkbox" name="consent" required aria-invalid="false" aria-describedby="e-consent" style="width: 22px; height: 22px; margin: 0; flex-shrink: 0; accent-color: #1F5C46">Zgadzam się na przetwarzanie moich danych w&nbsp;celu przygotowania oferty, zgodnie z&nbsp;polityką prywatności. *</label>
+<span id="e-consent" hidden class="field-err" style="font-size: 14px; color: #9B1C3A; font-weight: 700">Zaznacz zgodę, żebyśmy mogli odpowiedzieć na zapytanie.</span>
+</div>
+<button class="btn-board" type="submit" id="form-submit" aria-disabled="false" style="grid-column: 1 / -1; color: #FFFFFF; border: 0; font-family: inherit; font-weight: 700; font-size: 18px; padding: 16px 24px; border-radius: 4px; cursor: pointer; min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 10px">
+<svg id="form-spin" hidden class="spin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.2-8.6"></path></svg>
+<span id="form-label">Wyślij zapytanie</span>
+</button>
+<p id="form-live" aria-live="polite" class="sr"></p>
+<p id="form-fail" hidden role="alert" style="grid-column: 1 / -1; margin: 0; font-size: 15px; color: #9B1C3A; font-weight: 700"></p>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer style="background: #1B0F3D; color: #CFC6EA">
+<div style="max-width: 1180px; margin: 0 auto; padding: 48px max(24px, env(safe-area-inset-right)) max(36px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left)); display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px">
+<span translate="no" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px; color: #FFFFFF">[Twoja marka]</span>
+<nav aria-label="Stopka" style="display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 15px">
+<a href="#tematy" style="color: #CFC6EA; text-decoration: none; padding: 12px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Tematy</a>
+<a href="#cennik" style="color: #CFC6EA; text-decoration: none; padding: 12px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Cennik</a>
+<a href="#zamowienie" style="color: #CFC6EA; text-decoration: none; padding: 12px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Kontakt</a>
+<a href="#top" style="color: #CFC6EA; text-decoration: none; padding: 12px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Polityka prywatności</a>
+<a href="#top" style="color: #CFC6EA; text-decoration: none; padding: 12px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Regulamin</a>
+<a href="#top" style="color: #CFC6EA; text-decoration: none; padding: 12px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Standardy ochrony małoletnich</a>
+</nav>
+</div>
+<div style="border-top: 1px solid #3A2E66; padding-top: 18px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #ADA3D0">
+<span>[Nazwa spółki], NIP [—], KRS [—], [adres]</span>
+<span>© 2026 [Twoja marka]</span>
+</div>
+</div>
+</footer>
+
+</div>
+<script>
+(function(){
+  /* Menu na telefonie */
+  var mb=document.getElementById('menu-btn'), nav=document.getElementById('menu-glowne');
+  if(mb&&nav){
+    mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');mb.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu');});
+    nav.addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.setAttribute('aria-label','Otwórz menu');}});
+  }
+  /* FAQ: jedno otwarte pytanie, adres #pytanie-N */
+  var items=[].slice.call(document.querySelectorAll('.faq-item'));
+  function openItem(idx,push){
+    items.forEach(function(it,i){var b=it.querySelector('.faq-btn'),p=it.querySelector('p');var on=i===idx;b.setAttribute('aria-expanded',on?'true':'false');p.hidden=!on;});
+    if(push&&history.replaceState){history.replaceState(null,'',idx>=0?'#pytanie-'+(idx+1):'#pytania');}
+  }
+  items.forEach(function(it,i){it.querySelector('.faq-btn').addEventListener('click',function(){var on=this.getAttribute('aria-expanded')==='true';openItem(on?-1:i,true);});});
+  var m=location.hash.match(/^#pytanie-(\d+)$/); if(m){openItem(Number(m[1])-1,false);}
+  /* Formularz */
+  var form=document.getElementById('zapytanie'); if(!form) return;
+  var ok=document.getElementById('form-ok'), live=document.getElementById('form-live'), fail=document.getElementById('form-fail');
+  var btn=document.getElementById('form-submit'), spin=document.getElementById('form-spin'), label=document.getElementById('form-label');
+  var busy=false, emailRe=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  function setErr(el,errId,bad){el.setAttribute('aria-invalid',bad?'true':'false');if(el.type!=='checkbox'){el.classList.toggle('field-invalid',bad);}document.getElementById(errId).hidden=!bad;}
+  function setBusy(b){busy=b;btn.setAttribute('aria-disabled',b?'true':'false');spin.hidden=!b;label.textContent=b?'Wysyłanie…':'Wyślij zapytanie';}
+  function done(){form.hidden=true;ok.hidden=false;ok.focus();form.reset();}
+  document.getElementById('f-notes').addEventListener('keydown',function(e){if(e.key==='Enter'&&(e.metaKey||e.ctrlKey)){e.preventDefault();form.requestSubmit?form.requestSubmit():form.dispatchEvent(new Event('submit',{cancelable:true}));}});
+  document.getElementById('form-reset').addEventListener('click',function(){ok.hidden=true;form.hidden=false;document.getElementById('f-name').focus();});
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); if(busy) return; fail.hidden=true;
+    var n=form.elements.name, em=form.elements.email, c=form.elements.consent;
+    n.value=n.value.trim(); em.value=em.value.trim();
+    var bad={name:!n.value, email:!emailRe.test(em.value), consent:!c.checked};
+    setErr(n,'e-name',bad.name); setErr(em,'e-email',bad.email); setErr(c,'e-consent',bad.consent);
+    var cnt=(bad.name?1:0)+(bad.email?1:0)+(bad.consent?1:0);
+    if(cnt){live.textContent='Popraw '+cnt+' '+(cnt===1?'pole':'pola')+' w formularzu.';(bad.name?n:bad.email?em:c).focus();return;}
+    live.textContent='Wysyłanie zapytania…';
+    var data={}; new FormData(form).forEach(function(v,k){data[k]=v;});
+    var endpoint=form.getAttribute('data-endpoint');
+    if(!endpoint){
+      /* Brak skonfigurowanego odbiorcy: otwieramy program pocztowy z gotową wiadomością */
+      var to=form.getAttribute('data-mailto');
+      var lines=['Imię i nazwisko: '+data.name,'Szkoła: '+(data.school||''),'E-mail: '+data.email,'Telefon: '+(data.phone||''),'Temat: '+data.topic,'Forma: '+data.format,'Liczba uczestników: '+(data.people||''),'Preferowany termin: '+(data.date||''),'','Uwagi:',data.notes||''];
+      location.href='mailto:'+to+'?subject='+encodeURIComponent('Zapytanie o warsztat AI: '+data.topic)+'&body='+encodeURIComponent(lines.join('\n'));
+      live.textContent='Otworzyliśmy program pocztowy z gotową wiadomością.';
+      return;
+    }
+    setBusy(true);
+    fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){if(!r.ok) throw new Error(r.status); setBusy(false); live.textContent=''; done();})
+      .catch(function(){setBusy(false);fail.textContent='Nie udało się wysłać zapytania. Spróbuj ponownie albo zadzwoń: [+48 000 000 000].';fail.hidden=false;live.textContent='Nie udało się wysłać zapytania.';});
+  });
+})();
+</script>
+</body>
+</html>
