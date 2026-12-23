@@ -405,7 +405,11 @@ html,body{overflow-x:clip}
 <p style="margin: 0; line-height: 1.6; color: #3B2F5C">Dziękujemy. Ofertę i&nbsp;wolne terminy wyślemy na podany e-mail w&nbsp;ciągu [2]&nbsp;dni roboczych.</p>
 <button class="btn-ghost" type="button" id="form-reset" style="background: #FFFFFF; color: #24183F; font-family: inherit; font-weight: 700; font-size: 16px; padding: 11px 17px; border-radius: 4px; border: 1px solid #CFC8E8; cursor: pointer; min-height: 44px">Wyślij kolejne zapytanie</button>
 </div>
-<form id="zapytanie" class="form-pad" novalidate data-endpoint="" data-mailto="kontakt@twojadomena.pl" aria-describedby="form-hint" style="padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px">
+<form id="zapytanie" class="form-pad" novalidate data-endpoint="https://api.web3forms.com/submit" data-mailto="kontakt@twojadomena.pl" aria-describedby="form-hint" style="padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px">
+<input type="hidden" name="access_key" value="8559a346-6bc2-4b9b-9444-d145fdd988f8">
+<input type="hidden" name="subject" value="Nowe zapytanie o warsztat AI ze strony Wolnar&#281;ka">
+<input type="hidden" name="from_name" value="Strona Wolnar&#281;ka">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <p id="form-hint" style="grid-column: 1 / -1; margin: 0; font-size: 15px; color: #4E4470">Pola oznaczone * są wymagane.</p>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="f-name" style="font-size: 15px; font-weight: 700">Imię i&nbsp;nazwisko *</label>
